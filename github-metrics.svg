@@ -1,8 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="480" height="2104" class="">
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="2106" class="">
     <defs>
         <style/>
     </defs>
-    <style>@keyframes animation-gauge{0%{stroke-dasharray:0 329}}@keyframes animation-rainbow{0%,to{color:#7f00ff;fill:#7f00ff}14%{color:#a933ff;fill:#a933ff}29%{color:#007fff;fill:#007fff}43%{color:#00ff7f;fill:#00ff7f}57%{color:#ff0;fill:#ff0}71%{color:#ff7f00;fill:#ff7f00}86%{color:red;fill:red}}svg{font-family:-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif,Apple Color Emoji,Segoe UI Emoji;font-size:14px;color:#777}h1,h2,h3{margin:8px 0 2px;padding:0;color:#0366d6}h1{font-size:20px;font-weight:700}h2,h3{font-weight:400}h1 svg,h2 svg,h3 svg{fill:currentColor}h2{font-size:16px}h3{font-size:14px}section&gt;.field{margin-left:5px;margin-right:5px}.field{display:flex;align-items:center;margin-bottom:2px;white-space:nowrap}.field svg{margin:0 8px;fill:#959da5;flex-shrink:0}.field.error{color:#cb2431}.field.error svg{fill:#cb2431}.field.warning{color:#d79533}.field.warning svg{fill:#d79533}.row{display:flex;flex-wrap:wrap}.row section{flex:1 1 0}.column{display:flex;flex-direction:column;align-items:center}.center{justify-content:center}.horizontal-wrap{flex-wrap:wrap}.no-wrap{white-space:nowrap}.fill-width{width:100%}.avatar{border-radius:50%;margin:0 6px}.calendar.field{margin:4px 0 4px 7px}.calendar .day{outline:1px solid rgba(27,31,35,.04);outline-offset:-1px}svg.bar{margin:4px 0}.field.language{margin:0 8px;flex-grow:0}.field.language.details{display:flex;justify-content:space-between}.field.language.details small,.field.license.details small{display:flex;justify-content:space-between;color:#666;text-align:right}.field.language.details small&gt;*,.field.language.details&gt;*{flex:1 1 0}.field.language.details small&gt;:not(:last-child){margin-right:6px}footer{margin-top:8px;font-size:10px;font-style:italic;color:#666;text-align:right;display:flex;flex-direction:column;justify-content:flex-end;padding:0 4px}.gauge{stroke-linecap:round;fill:none}.gauge.info{color:#58a6ff}.gauge-arc,.gauge-base{stroke:currentColor;stroke-width:10}.gauge-base{stroke-opacity:.2}.gauge-arc{fill:none;stroke-dashoffset:0;animation-delay:250ms;animation:animation-gauge 1s ease forwards}.gauge text{fill:currentColor;font-size:40px;font-family:monospace;text-anchor:middle;font-weight:600}.gauge .title{font-size:18px;color:#777}.topics{display:flex;flex-wrap:wrap}.topics img{border-radius:5px;margin:4px}.repository{display:flex;flex-direction:column;width:100%;margin:6px 0}.activity{margin-bottom:12px}.activity .field{width:100%;overflow:hidden;text-overflow:ellipsis;max-width:450px;white-space:nowrap;margin-bottom:0}.activity .field .content{flex-grow:1;text-overflow:ellipsis;overflow:hidden}.activity .issue,.activity .repo{display:inline;color:#58a6ff}.activity .code,code,span.code{background-color:#7777771f;border-radius:6px;color:#777;padding:1px 5px;font-size:80%;font-family:SFMono-Regular,Consolas,Liberation Mono,Menlo,monospace}.activity .code,span.code{margin:0 4px -3px}.activity .details{padding-left:38px;display:flex;flex-direction:column;font-size:13px;color:#666}.activity .details&gt;.comment{overflow:hidden;text-overflow:ellipsis;display:block;width:420px;margin-top:6px;border-left:3px solid #777777b2;padding-left:6px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}svg.calendar{margin-left:13px;margin-top:4px}svg.calendar text{font-size:18px;fill:currentColor}.field.license.details{display:flex;justify-content:space-between}.achievement{display:flex;margin:4px 0}.achievement .icon{margin:0 4px;width:44px;height:44px}.achievement .text{font-size:12px;color:#666}.achievement .title{font-size:14px;color:#58a6ff}.achievement .gauge.info{color:#58a6ff}.achievement .value{background-color:#58a6ff26}.achievement.x .title{color:#666}.achievement.x .gauge.info{color:#b0b0b0}.achievement.x .value{background-color:#b0b0b026}.achievement.b .title{color:#9d8fff}.achievement.b .gauge.info{color:#9e91ff}.achievement.b .value{background-color:#9e91ff26}.achievement.a .title{color:#d79533}.achievement.a .gauge.info{color:#e7bd69}.achievement.a .value{background-color:#e7bd6926}.achievement.s .gauge.info,.achievement.s .title{color:#eb355e}.achievement.s .value{background-color:#eb355e26}.achievement.secret .title{color:#ff76cd}.achievement.secret .gauge.info{color:#ff79d1}.achievement.secret .value{background-color:#ff79d126}.achievement .gh,.achievement .value{border:1px solid currentColor;border-radius:16px;font-size:10px;padding:0 5px;white-space:nowrap}.achievement .gauge-arc,.achievement .gauge-base{stroke-width:6}.achievement .value-wrapper{margin-bottom:-50px;margin-top:36px;display:none}.achievement .value{margin-left:46px}.achievements.compact{display:flex;flex-wrap:wrap}.achievements.compact .achievement{flex-direction:column-reverse;align-items:center;width:80px}#metrics-end,.achievements.compact .info{width:100%}.achievements.compact .achievement .title{margin-bottom:2px;text-transform:capitalize;text-align:center}.achievements.compact .achievement .title .prefix{min-height:13px;font-size:10px;display:block;margin-bottom:-.25rem}.achievements.compact .achievement .value-wrapper{display:flex}.achievements.compact .achievement .gh,.achievements.compact .achievement .text{display:none}code{display:inline-block}.token.comment{color:#690}:root{--color-calendar-graph-day-bg:#ebedf0;--color-calendar-graph-day-border:rgba(27,31,35,0.06);--color-calendar-graph-day-L1-bg:#9be9a8;--color-calendar-graph-day-L2-bg:#40c463;--color-calendar-graph-day-L3-bg:#30a14e;--color-calendar-graph-day-L4-bg:#216e39;--color-calendar-halloween-graph-day-L1-bg:#ffee4a;--color-calendar-halloween-graph-day-L2-bg:#ffc501;--color-calendar-halloween-graph-day-L3-bg:#fe9600;--color-calendar-halloween-graph-day-L4-bg:#03001c;--color-calendar-winter-graph-day-L1-bg:#0a3069;--color-calendar-winter-graph-day-L2-bg:#0969da;--color-calendar-winter-graph-day-L3-bg:#54aeff;--color-calendar-winter-graph-day-L4-bg:#b6e3ff;--color-calendar-graph-day-L4-border:rgba(27,31,35,0.06);--color-calendar-graph-day-L3-border:rgba(27,31,35,0.06);--color-calendar-graph-day-L2-border:rgba(27,31,35,0.06);--color-calendar-graph-day-L1-border:rgba(27,31,35,0.06)}</style>
+    <style>@keyframes animation-gauge{0%{stroke-dasharray:0 329}}@keyframes animation-rainbow{0%,to{color:#7f00ff;fill:#7f00ff}14%{color:#a933ff;fill:#a933ff}29%{color:#007fff;fill:#007fff}43%{color:#00ff7f;fill:#00ff7f}57%{color:#ff0;fill:#ff0}71%{color:#ff7f00;fill:#ff7f00}86%{color:red;fill:red}}svg{font-family:-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif,Apple Color Emoji,Segoe UI Emoji;font-size:14px;color:#777}svg.large .largeable{width:474px}svg.large .largeable&gt;.row{width:100%}svg.large .column.largeable,svg.large .largeable-inline-flex,svg.large .row.largeable{display:inline-flex}svg.large .largeable-column-fields,svg.large .largeable-flex-wrap{display:flex;flex-wrap:wrap}svg.large .largeable-column-fields&gt;.field{width:230px}svg.large .largeable-width-half{width:50%}h1,h2,h3{margin:8px 0 2px;padding:0;color:#0366d6}h1{font-size:20px;font-weight:700}h2,h3{font-weight:400}h1 svg,h2 svg,h3 svg{fill:currentColor}h2{font-size:16px}h3{font-size:14px}section&gt;.field{margin-left:5px;margin-right:5px}.field{display:flex;align-items:center;margin-bottom:2px;white-space:nowrap}.field svg{margin:0 8px;fill:#959da5;flex-shrink:0}.field.error{color:#cb2431}.field.error svg{fill:#cb2431}.row{display:flex;flex-wrap:wrap}.row section{flex:1 1 0}.column{display:flex;flex-direction:column;align-items:center}.center{justify-content:center}.horizontal-wrap{flex-wrap:wrap}.no-wrap{white-space:nowrap}.fill-width{width:100%}.avatar{border-radius:50%;margin:0 6px}.calendar.field{margin:4px 0 4px 7px}.calendar .day{outline:1px solid rgba(27,31,35,.04);outline-offset:-1px}svg.bar{margin:4px 0}.field.language{margin:0 8px;flex-grow:0}.field.language.details{display:flex;justify-content:space-between}.field.language.details small,.field.license.details small{display:flex;justify-content:space-between;color:#666;text-align:right}.field.language.details small&gt;*,.field.language.details&gt;*{flex:1 1 0}.field.language.details small&gt;:not(:last-child){margin-right:6px}footer{margin-top:8px;font-size:10px;font-style:italic;color:#666;text-align:right;display:flex;flex-direction:column;justify-content:flex-end;padding:0 4px}.gauge{stroke-linecap:round;fill:none}.gauge.info{color:#58a6ff}.gauge-arc,.gauge-base{stroke:currentColor;stroke-width:10}.gauge-base{stroke-opacity:.2}.gauge-arc{fill:none;stroke-dashoffset:0;animation-delay:250ms;animation:animation-gauge 1s ease forwards}.gauge text{fill:currentColor;font-size:40px;font-family:monospace;text-anchor:middle;font-weight:600}.gauge .title{font-size:18px;color:#777}.topics{display:flex;flex-wrap:wrap}.topics img{border-radius:5px;margin:4px}.repository{display:flex;flex-direction:column;width:100%;margin:6px 0}.activity{margin-bottom:12px}.activity .field{width:100%;overflow:hidden;text-overflow:ellipsis;max-width:450px;white-space:nowrap;margin-bottom:0}.activity .field .content{flex-grow:1;text-overflow:ellipsis;overflow:hidden}.activity .issue,.activity .repo{display:inline;color:#58a6ff}.activity .code,code,span.code{background-color:#7777771f;border-radius:6px;color:#777;padding:1px 5px;font-size:80%;font-family:SFMono-Regular,Consolas,Liberation Mono,Menlo,monospace}.activity .code,span.code{margin:0 4px -3px}.activity .details{padding-left:38px;display:flex;flex-direction:column;font-size:13px;color:#666}.activity .commit{display:flex;align-items:center}.activity .details&gt;.comment{overflow:hidden;text-overflow:ellipsis;display:block;width:420px;margin-top:6px;border-left:3px solid #777777b2;padding-left:6px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}svg.large .activity .field{max-width:900px}svg.calendar{margin-left:13px;margin-top:4px}svg.calendar text{font-size:18px;fill:currentColor}.field.license.details{display:flex;justify-content:space-between}.achievement{display:flex;margin:4px 0}.achievement .icon{margin:0 4px;width:44px;height:44px}.achievement .text{font-size:12px;color:#666}.achievement .title{font-size:14px;color:#58a6ff}.achievement .gauge.info{color:#58a6ff}.achievement .value{background-color:#58a6ff26}.achievement.x .title{color:#666}.achievement.x .gauge.info{color:#b0b0b0}.achievement.x .value{background-color:#b0b0b026}.achievement.b .title{color:#9d8fff}.achievement.b .gauge.info{color:#9e91ff}.achievement.b .value{background-color:#9e91ff26}.achievement.a .title{color:#d79533}.achievement.a .gauge.info{color:#e7bd69}.achievement.a .value{background-color:#e7bd6926}.achievement.s .gauge.info,.achievement.s .title{color:#eb355e}.achievement.s .value{background-color:#eb355e26}.achievement.secret .title{color:#ff76cd}.achievement.secret .gauge.info{color:#ff79d1}.achievement.secret .value{background-color:#ff79d126}.achievement .gh,.achievement .value{border:1px solid currentColor;border-radius:16px;font-size:10px;padding:0 5px;white-space:nowrap}.achievement .gauge-arc,.achievement .gauge-base{stroke-width:6}.achievement .value-wrapper{margin-bottom:-50px;margin-top:36px;display:none}.achievement .value{margin-left:46px}.achievements.compact{display:flex;flex-wrap:wrap}.achievements.compact .achievement{flex-direction:column-reverse;align-items:center;width:80px}#metrics-end,.achievements.compact .info{width:100%}.achievements.compact .achievement .title{margin-bottom:2px;text-transform:capitalize;text-align:center}.achievements.compact .achievement .title .prefix{min-height:13px;font-size:10px;display:block;margin-bottom:-.25rem}.achievements.compact .achievement .value-wrapper{display:flex}.achievements.compact .achievement .gh,.achievements.compact .achievement .text{display:none}code{display:inline-block}:root{--color-calendar-graph-day-bg:#ebedf0;--color-calendar-graph-day-border:rgba(27,31,35,0.06);--color-calendar-graph-day-L1-bg:#9be9a8;--color-calendar-graph-day-L2-bg:#40c463;--color-calendar-graph-day-L3-bg:#30a14e;--color-calendar-graph-day-L4-bg:#216e39;--color-calendar-halloween-graph-day-L1-bg:#ffee4a;--color-calendar-halloween-graph-day-L2-bg:#ffc501;--color-calendar-halloween-graph-day-L3-bg:#fe9600;--color-calendar-halloween-graph-day-L4-bg:#03001c;--color-calendar-winter-graph-day-L1-bg:#0a3069;--color-calendar-winter-graph-day-L2-bg:#0969da;--color-calendar-winter-graph-day-L3-bg:#54aeff;--color-calendar-winter-graph-day-L4-bg:#b6e3ff;--color-calendar-graph-day-L4-border:rgba(27,31,35,0.06);--color-calendar-graph-day-L3-border:rgba(27,31,35,0.06);--color-calendar-graph-day-L2-border:rgba(27,31,35,0.06);--color-calendar-graph-day-L1-border:rgba(27,31,35,0.06)}</style>
     <style/>
     <foreignObject x="0" y="0" width="100%" height="100%">
         <div xmlns="http://www.w3.org/1999/xhtml" xmlns:xlink="http://www.w3.org/1999/xlink" class="items-wrapper">
@@ -43,7 +43,7 @@
                                     <rect class="day" x="150" y="0" width="11" height="11" fill="#9be9a8" rx="2" ry="2"/>
                                     <rect class="day" x="165" y="0" width="11" height="11" fill="#9be9a8" rx="2" ry="2"/>
                                     <rect class="day" x="180" y="0" width="11" height="11" fill="#30a14e" rx="2" ry="2"/>
-                                    <rect class="day" x="195" y="0" width="11" height="11" fill="#9be9a8" rx="2" ry="2"/>
+                                    <rect class="day" x="195" y="0" width="11" height="11" fill="#40c463" rx="2" ry="2"/>
                                 </g>
                             </svg>
                         </div>
@@ -69,7 +69,7 @@
                             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
                                 <path fill-rule="evenodd" d="M10.5 7.75a2.5 2.5 0 11-5 0 2.5 2.5 0 015 0zm1.43.75a4.002 4.002 0 01-7.86 0H.75a.75.75 0 110-1.5h3.32a4.001 4.001 0 017.86 0h3.32a.75.75 0 110 1.5h-3.32z"/>
                             </svg>
-                            5289 Commits
+                            5325 Commits
                         </div>
                         <div class="field">
                             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
@@ -81,20 +81,20 @@
                             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
                                 <path fill-rule="evenodd" d="M7.177 3.073L9.573.677A.25.25 0 0110 .854v4.792a.25.25 0 01-.427.177L7.177 3.427a.25.25 0 010-.354zM3.75 2.5a.75.75 0 100 1.5.75.75 0 000-1.5zm-2.25.75a2.25 2.25 0 113 2.122v5.256a2.251 2.251 0 11-1.5 0V5.372A2.25 2.25 0 011.5 3.25zM11 2.5h-1V4h1a1 1 0 011 1v5.628a2.251 2.251 0 101.5 0V5A2.5 2.5 0 0011 2.5zm1 10.25a.75.75 0 111.5 0 .75.75 0 01-1.5 0zM3.75 12a.75.75 0 100 1.5.75.75 0 000-1.5z"/>
                             </svg>
-                            2159 Pull requests opened
+                            2199 Pull requests opened
                         </div>
                         <div class="field">
                             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
                                 <path d="M8 9.5a1.5 1.5 0 100-3 1.5 1.5 0 000 3z"/>
                                 <path fill-rule="evenodd" d="M8 0a8 8 0 100 16A8 8 0 008 0zM1.5 8a6.5 6.5 0 1113 0 6.5 6.5 0 01-13 0z"/>
                             </svg>
-                            917 Issues opened
+                            918 Issues opened
                         </div>
                         <div class="field">
                             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
                                 <path fill-rule="evenodd" d="M2.75 2.5a.25.25 0 00-.25.25v7.5c0 .138.112.25.25.25h2a.75.75 0 01.75.75v2.19l2.72-2.72a.75.75 0 01.53-.22h4.5a.25.25 0 00.25-.25v-7.5a.25.25 0 00-.25-.25H2.75zM1 2.75C1 1.784 1.784 1 2.75 1h10.5c.966 0 1.75.784 1.75 1.75v7.5A1.75 1.75 0 0113.25 12H9.06l-2.573 2.573A1.457 1.457 0 014 13.543V12H2.75A1.75 1.75 0 011 10.25v-7.5z"/>
                             </svg>
-                            2207 issue comments
+                            2429 issue comments
                         </div>
                     </section>
                     <section>
@@ -171,7 +171,7 @@
                                     <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
                                         <path xmlns="http://www.w3.org/2000/svg" fill-rule="evenodd" d="M2.5 3.5c0-.133.058-.318.282-.55.227-.237.592-.484 1.1-.708C4.899 1.795 6.354 1.5 8 1.5c1.647 0 3.102.295 4.117.742.51.224.874.47 1.101.707.224.233.282.418.282.551 0 .133-.058.318-.282.55-.227.237-.592.484-1.1.708C11.101 5.205 9.646 5.5 8 5.5c-1.647 0-3.102-.295-4.117-.742-.51-.224-.874-.47-1.101-.707-.224-.233-.282-.418-.282-.551zM1 3.5c0-.626.292-1.165.7-1.59.406-.422.956-.767 1.579-1.041C4.525.32 6.195 0 8 0c1.805 0 3.475.32 4.722.869.622.274 1.172.62 1.578 1.04.408.426.7.965.7 1.591v9c0 .626-.292 1.165-.7 1.59-.406.422-.956.767-1.579 1.041C11.476 15.68 9.806 16 8 16c-1.805 0-3.475-.32-4.721-.869-.623-.274-1.173-.62-1.579-1.04-.408-.426-.7-.965-.7-1.591v-9zM2.5 8V5.724c.241.15.503.286.779.407C4.525 6.68 6.195 7 8 7c1.805 0 3.475-.32 4.722-.869.275-.121.537-.257.778-.407V8c0 .133-.058.318-.282.55-.227.237-.592.484-1.1.708C11.101 9.705 9.646 10 8 10c-1.647 0-3.102-.295-4.117-.742-.51-.224-.874-.47-1.101-.707C2.558 8.318 2.5 8.133 2.5 8zm0 2.225V12.5c0 .133.058.318.282.55.227.237.592.484 1.1.708 1.016.447 2.471.742 4.118.742 1.647 0 3.102-.295 4.117-.742.51-.224.874-.47 1.101-.707.224-.233.282-.418.282-.551v-2.275c-.241.15-.503.285-.778.406-1.247.549-2.917.869-4.722.869-1.805 0-3.475-.32-4.721-.869a6.236 6.236 0 01-.779-.406z"/>
                                     </svg>
-                                    565 MB used
+                                    567 MB used
                                 </div>
                             </section>
                             <section>
@@ -412,7 +412,7 @@
                 <h3 class="field">Recently used languages</h3>
                 <small>No recent push activity found
                 
-                  over last 1 day</small>
+                  over last 2 days</small>
                 <div class="field center horizontal-wrap fill-width">
                 </div>
             </section>
@@ -2563,164 +2563,25 @@
                                     </svg>
                                     <div class="content">
                                         Commented on
-                                        <span class="issue">#3998 Newsletter : plafond par adresse, IP de consentement réelle, limites manquantes</span>
-                                    </div>
-                                </div>
-                                <div class="details">
-                                    <div>opened by moxer-mmh in <span class="repo">Logis-Ressources-Inc/LogisHub</span></div>
-                                    <div class="comment">Debut (revue 7756185977): classement d'erreur sur toutes les tentatives (maybe_sent), idempotency_key derivee du hash du jeton. Branche goal/GH-3998-idempotence. Refs #3998.</div>
-                                </div>
-                            </section>
-                        </div>
-                        <div class="row fill-width">
-                            <section class="activity">
-                                <div class="field">
-                                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
-                                        <path fill-rule="evenodd" d="M2.75 2.5a.25.25 0 00-.25.25v7.5c0 .138.112.25.25.25h2a.75.75 0 01.75.75v2.19l2.72-2.72a.75.75 0 01.53-.22h4.5a.25.25 0 00.25-.25v-7.5a.25.25 0 00-.25-.25H2.75zM1 2.75C1 1.784 1.784 1 2.75 1h10.5c.966 0 1.75.784 1.75 1.75v7.5A1.75 1.75 0 0113.25 12H9.06l-2.573 2.573A1.457 1.457 0 014 13.543V12H2.75A1.75 1.75 0 011 10.25v-7.5z"/>
-                                    </svg>
-                                    <div class="content">
-                                        Commented on
-                                        <span class="issue">#3998 Newsletter : plafond par adresse, IP de consentement réelle, limites manquantes</span>
-                                    </div>
-                                </div>
-                                <div class="details">
-                                    <div>opened by moxer-mmh in <span class="repo">Logis-Ressources-Inc/LogisHub</span></div>
-                                    <div class="comment">#4008 fusionnée dans dev (4606c2bf3). Le jeton n'est libéré que sur les erreurs sûres (non configuré, 4xx dont 429, construction). Le montage apps/mobile/lib remet dev au vert. Suivi MEDIUM en cours : le classement ne regarde que la dernière tentative de réessai (ex. délai puis 429 libère à tort), à fermer avec une idempotency_key (hash du jeton) sur le courriel de confirmation.</div>
-                                </div>
-                            </section>
-                        </div>
-                        <div class="row fill-width">
-                            <section class="activity">
-                                <div class="field">
-                                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
-                                        <path fill-rule="evenodd" d="M2.75 2.5a.25.25 0 00-.25.25v7.5c0 .138.112.25.25.25h2a.75.75 0 01.75.75v2.19l2.72-2.72a.75.75 0 01.53-.22h4.5a.25.25 0 00.25-.25v-7.5a.25.25 0 00-.25-.25H2.75zM1 2.75C1 1.784 1.784 1 2.75 1h10.5c.966 0 1.75.784 1.75 1.75v7.5A1.75 1.75 0 0113.25 12H9.06l-2.573 2.573A1.457 1.457 0 014 13.543V12H2.75A1.75 1.75 0 011 10.25v-7.5z"/>
-                                    </svg>
-                                    <div class="content">
-                                        Commented on
-                                        <span class="issue">#4008 fix(backend): GH-3998 release the confirmation token only when no mail can have left</span>
-                                    </div>
-                                </div>
-                                <div class="details">
-                                    <div>opened by moxer-mmh in <span class="repo">Logis-Ressources-Inc/LogisHub</span></div>
-                                    <div class="comment">Fusionnée dans dev (squash 4606c2bf3). Revue favorable (7756185977), suite backend complète verte avec les montages de la PR : 12248 passed, 0 failed. Corrige aussi test_gh3552, rouge sur dev depuis #4006. Refs #3998</div>
-                                </div>
-                            </section>
-                        </div>
-                        <div class="row fill-width">
-                            <section class="activity">
-                                <div class="field">
-                                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
-                                        <path fill-rule="evenodd" d="M2.75 2.5a.25.25 0 00-.25.25v7.5c0 .138.112.25.25.25h2a.75.75 0 01.75.75v2.19l2.72-2.72a.75.75 0 01.53-.22h4.5a.25.25 0 00.25-.25v-7.5a.25.25 0 00-.25-.25H2.75zM1 2.75C1 1.784 1.784 1 2.75 1h10.5c.966 0 1.75.784 1.75 1.75v7.5A1.75 1.75 0 0113.25 12H9.06l-2.573 2.573A1.457 1.457 0 014 13.543V12H2.75A1.75 1.75 0 011 10.25v-7.5z"/>
-                                    </svg>
-                                    <div class="content">
-                                        Commented on
-                                        <span class="issue">#4008 fix(backend): GH-3998 release the confirmation token only when no mail can have left</span>
+                                        <span class="issue">#3413 infra: move Supabase from us-west-2 to ca-central-1 (tracking)</span>
                                     </div>
                                 </div>
                                 <div class="details">
                                     <div>opened by moxer-mmh in <span class="repo">Logis-Ressources-Inc/LogisHub</span></div>
                                     <div class="comment">
-                                        Verdict : ok pour fusion pour le montage, ok avec un MEDIUM à corriger bientôt pour le classement des erreurs Resend.
-Revue en lecture seule de ab2ea723c (PR MERGEABLE et CLEAN). Tests touchés :
-                                        <code>test_gh3998_safe_release</code>
-                                        21 passed,
-                                        <code>test_gh3998_newsletter_cap</code>
-                                        37 passed,
-                                        <code>test_newsletter_subscribers</code>
-                                        11 passed,
-                                        <code>test_gh2642_newsletter_public_router</code>
-                                        12 passed. Suite backend complète dans l'image
-                                        <code>logishub-backend</code>
-                                        avec les montages exacts de la PR : 12248 passed, 148 skipped, 0 failed.
-1. Classement des erreurs Resend
+                                        Répétition complète terminée, 2026-12-16 (12:24 à 12:59 UTC),
+                                        <code>scripts/canada-cutover.sh rehearsal</code>
+                                        , US lu en lecture seule, seul Canada écrit (vérifié avant : 0 réservation, 4 comptes de test sans donnée).
 
-Le client (
-                                        <code>resend_client.py</code>
-                                        ) réessaie 3 fois sur 429, 500, 502, 503, 504 et sur toute erreur réseau httpx. Après la dernière tentative, une 429 devient
-                                        <code>ResendSendError(status_code=429)</code>
-                                        , une 5xx
-                                        <code>status_code=5xx</code>
-                                        , et un délai ou une erreur réseau
-                                        <code>ResendSendError</code>
-                                        sans statut. Le classement tient pour une erreur homogène : 429 ou 4xx seule (3 tentatives toutes refusées) libère, 5xx seule, délai seul ou erreur après coup (réponse illisible, clé
-                                        <code>id</code>
-                                        absente) gardent. Je l'ai vérifié avec le vrai client et un httpx simulé.
-Libérer sur 429 est correct : Resend refuse la requête avant de la traiter, aucun courriel ne part, et l'utilisateur ne doit pas attendre une heure.
-MEDIUM : le classement ne regarde que la dernière tentative. Avec les séquences
-                                        <code>délai, 502, 429</code>
-                                        et
-                                        <code>502, 502, 429</code>
-                                        , le client lève
-                                        <code>ResendSendError(status=429)</code>
-                                        et
-                                        <code>_refused_before_sending</code>
-                                        renvoie vrai, alors qu'une tentative précédente a pu être acceptée par Resend (un 502 ou un délai peut survenir après le traitement). Le jeton est libéré et le prochain appel renvoie un second courriel : c'est exactement le cas ambigu que la PR veut fermer. Étroit (il faut une tentative ambiguë puis un 429 final), mais réel. Correctif au choix : (a) que
-                                        <code>_request</code>
-                                        marque l'exception
-                                        <code>maybe_sent=True</code>
-                                        dès qu'une tentative précédente a été ambiguë, et que le classement la lise ; (b) mettre une
-                                        <code>idempotency_key</code>
-                                        (hash du jeton) sur le
-                                        <code>ResendMessage</code>
-                                        de confirmation, ce que le client sait déjà envoyer (GH-3143), ce qui rend aussi les réessais internes sans doublon.
-Les erreurs de construction (non configuré,
-                                        <code>format</code>
-                                        ,
-                                        <code>sanitize_html</code>
-                                        ,
-                                        <code>get_newsletter_settings</code>
-                                        , constructeur du client) sont toutes dans le
-                                        <code>try</code>
-                                        de
-                                        <code>_build_confirmation</code>
-                                        : rien n'est parti, le jeton est libéré, et la tâche ne lève jamais.
-Le journal : la branche « libérée » utilise
-                                        <code>logger.exception</code>
-                                        , la branche « gardée » un
-                                        <code>logger.warning</code>
-                                        avec le type et le message de l'erreur, ce qui reste visible.
-
-2. Montage élargi
-                                        <code>apps/mobile/lib</code>
-                                        Rien de sensible de plus que ce qui est déjà versionné : 1160 fichiers Dart plus les ARB, aucun
-                                        <code>.env</code>
-                                        , aucun fichier non Dart ou caché. Aucune clé Stripe,
-                                        <code>sk</code>
-                                        ,
-                                        <code>phx</code>
-                                        , clé privée ou
-                                        <code>service_role</code>
-                                        réelle (la seule occurrence est un commentaire dans
-                                        <code>vendor_audit_event.dart</code>
-                                        ).
-                                        <code>firebase_options.dart</code>
-                                        contient trois clés Firebase
-                                        <code>AIza...</code>
-                                        : ce sont des identifiants clients publics par conception, déjà livrés dans les applications et suivis par git (
-                                        <code>git ls-files</code>
-                                        le confirme). Lecture seule, donc aucune écriture possible.
-                                        <code>ci.yml</code>
-                                        ne casse pas : le job backend fait
-                                        <code>docker compose run --rm backend pytest</code>
-                                        après un
-                                        <code>actions/checkout</code>
-                                        complet, donc
-                                        <code>apps/mobile/lib</code>
-                                        existe, et le test
-                                        <code>test_gh3552</code>
-                                        y passe. J'ai relancé toute la suite avec exactement les sept montages de compose, sans échec.
-LOW : le montage fait voir à un test des fichiers qu'il ne voyait pas (148 tests ignorés restants dans le conteneur, surtout dépendants d'une base). À surveiller si d'autres tests passent de « ignoré » à « rouge » en ajoutant des dossiers.
-
-3. Dev est-il vraiment rouge ? Oui. J'ai extrait
-                                        <code>origin/dev</code>
-                                        (compose de dev, qui monte seulement
-                                        <code>apps/mobile/lib/l10n</code>
-                                        ) et lancé le test dans l'image avec ces montages :
-                                        <code>test_mobile_never_selects_hidden_or_all_columns_of_escrow</code>
-                                        échoue (
-                                        <code>assert 0 &gt;= 1</code>
-                                        , aucun fichier Dart trouvé), 1 failed 6 passed. Avec le montage de la PR : 7 passed. Le correctif est donc nécessaire. Je n'ai pas relancé la suite complète sur dev, seulement ce fichier.
-Aucune modification, aucun push, aucune fusion de ma part.
+Durées : dump 485 s, restauration 1180 s (1 tentative), post-restore 244 s, stockage 148 s, total environ 35 min. Fenêtre de gel prévue : 60 min.
+Parité : identique sur 237 contrôles (stage 80). Stockage : 106 objets, 125 335 939 octets, 0 écart sha256.
+Comparaison indépendante après coup : auth.users 46 = 46, objets par bucket identiques, 11 buckets identiques, 11 secrets Vault identiques (APP_RELEASE_SYNC_SECRET ajouté). Différences attendues seulement : sessions, flow_state, refresh_tokens, mfa_challenges (tout le monde se reconnecte), cron.job_run_details, cron inactifs à Canada jusqu'au stage 95.
+Essai de fumée Canada : compte créé, connexion mot de passe, jeton valide, RPC anonyme 200, compte retiré.
+Alerte : le secret client Google est vide à Canada (action humaine dans Google Cloud, voir le plan).
+Alerte : /home est plein à 100 % (docker root /home/docker, 667 volumes inutilisés 33 Go, 3 conteneurs arrêtés 4,6 Go). Le dump va dans /var/tmp (disque racine, 26 Go libres), mais
+                                        <code>git commit</code>
+                                        , les pulls Docker et un nouveau worktree échouent. Rien supprimé par moi.
+Plan écrit : docs/plans/2026-12-16-GH-3413-bascule-canada.md. La bascule réelle attend la fenêtre 02:00 à 05:00 heure de l'Est (08:00 à 11:00 CET), donc cette nuit au plus tôt, avec une nouvelle répétition fraîche juste avant. Rien changé dans Doppler prd, US n'a pas été écrit.
                                     </div>
                                 </div>
                             </section>
@@ -2733,116 +2594,127 @@ Aucune modification, aucun push, aucune fusion de ma part.
                                     </svg>
                                     <div class="content">
                                         Commented on
-                                        <span class="issue">#4007 feat(mobile): GH-3901 demander la superficie (pied carre)</span>
+                                        <span class="issue">#4045 feat(web): GH-4043 admin Demandes page and unsent applications</span>
                                     </div>
                                 </div>
                                 <div class="details">
                                     <div>opened by moxer-mmh in <span class="repo">Logis-Ressources-Inc/LogisHub</span></div>
                                     <div class="comment">
-                                        Revue indépendante (lecture seule, 84b36a3a8) : ok pour fusion, avec deux points MEDIUM à corriger de préférence avant.
-Vérifié :
-
-Contrat serveur (migration
-                                        <code>20270116230000</code>
-                                        sur origin/dev) : pour
-                                        <code>per_sqft</code>
-                                        ,
-                                        <code>p_requested_hours</code>
-                                        porte la superficie.
-                                        <code>NULL</code>
-                                        donne
-                                        <code>AREA_REQUIRED</code>
-                                        , hors 50 à 50 000 ou non entier donne
-                                        <code>INVALID_AREA</code>
-                                        (avec
-                                        <code>min_sqft</code>
-                                        ,
-                                        <code>max_sqft</code>
-                                        ). L'app envoie un entier, mêmes bornes (
-                                        <code>kMinAreaSqft</code>
-                                        ,
-                                        <code>kMaxAreaSqft</code>
-                                        ). Le serveur reste l'autorité.
-Autres unités :
-                                        <code>_hours</code>
-                                        renvoie la superficie seulement si
-                                        <code>_config.isPerSqft</code>
-                                        . Les services à l'heure ou au forfait gardent leur calcul, et
-                                        <code>needsOptionsStep</code>
-                                        ne change que pour
-                                        <code>per_sqft</code>
-                                        . La superficie ne part jamais pour eux.
-État : la superficie vit dans l'état du flux d'un service, pas de réutilisation d'un service à l'autre. Le contrôleur de devis garde son debounce de 400 ms et l'annulation par séquence (
-                                        <code>_seq</code>
-                                        ) : pas de requête à chaque frappe. Aucun devis n'est demandé tant que la valeur est invalide (
-                                        <code>if (value != null)</code>
-                                        ).
-Textes : FR au tutoiement (« Indique », « ton prix », « Entre »), EN correct, aucun tiret long, moyen ni double.
-                                        <code>LhTextField</code>
-                                        ,
-                                        <code>AppSpacing</code>
-                                        ,
-                                        <code>context.bodySmall</code>
-                                        .
-                                        <code>pubspec.lock</code>
-                                        absent du diff.
-                                        <code>area_sqft_test.dart</code>
+                                        ok pour fusion
+Revue en lecture seule, contrôlée contre
+                                        <code>service_requests_router.py</code>
                                         et
-                                        <code>booking_flow_area_test.dart</code>
-                                        sur l'hôte : 26 verts.
+                                        <code>models/service_request.py</code>
+                                        sur origin/dev.
 
-À corriger :
+Contrat : chemins exacts (
+                                        <code>/api/v1/admin/service-requests</code>
+                                        et
+                                        <code>/unsent-applications</code>
+                                        ),
+                                        <code>{items, total}</code>
+                                        ,
+                                        <code>limit</code>
+                                        /
+                                        <code>offset</code>
+                                        via URLSearchParams. Tous les champs de
+                                        <code>AdminServiceRequestItem</code>
+                                        et
+                                        <code>AdminUnsentApplicationItem</code>
+                                        sont présents dans les types, avec une nullabilité plus large que le backend (sans risque).
+Pagination : taille 50 (dans la borne 1 à 200),
+                                        <code>getNextPageParam</code>
+                                        correct (page pleine et chargé &lt; total), dédoublonnage par id. Chargement, erreur (retry) et vide sont gérés par DataTable dans les deux listes, FR/EN via
+                                        <code>t()</code>
+                                        ou
+                                        <code>messageFr/messageEn</code>
+                                        . Le lien
+                                        <code>/users/$userId</code>
+                                        utilise le Link typé, testé.
+Sécurité : aucun
+                                        <code>dangerouslySetInnerHTML</code>
+                                        , tout passe par le JSX échappé. Pas de persister react-query dans le code (courriels en mémoire seulement, staleTime 15 s). Accès limité à
+                                        <code>require_admin</code>
+                                        côté serveur.
 
-MEDIUM (
-                                        <code>booking_flow_screen.dart</code>
-                                        ,
-                                        <code>_onToggle</code>
-                                        ,
-                                        <code>_onQuantity</code>
-                                        , le chemin de réservation « book again »,
-                                        <code>_refreshQuotes</code>
-                                        ) : la PR dit qu'aucun devis n'est demandé sans superficie valide. C'est vrai pour le premier devis et pour la frappe, pas pour ces chemins. Cocher une option avant d'avoir saisi la superficie lance un devis avec
-                                        <code>requestedHours: null</code>
-                                        , que le serveur refuse en
-                                        <code>AREA_REQUIRED</code>
-                                        . Le rachat d'une réservation
-                                        <code>per_sqft</code>
-                                        fait de même, et ne préremplit pas la superficie alors que
-                                        <code>draft.requestedHours</code>
-                                        la contient (le code ne le fait que pour
-                                        <code>isHourly</code>
-                                        ). Garder
-                                        <code>_refreshQuotes</code>
-                                        quand
-                                        <code>isPerSqft &amp;&amp; _area == null</code>
-                                        , et préremplir
-                                        <code>_areaText</code>
-                                        au rachat.
-MEDIUM (
-                                        <code>LiveQuoteController.update</code>
-                                        ,
-                                        <code>_hours = requestedHours ?? _hours</code>
-                                        ) : quand la superficie devient invalide, le contrôleur garde l'ancienne valeur et l'ancien devis. Le prix de l'ancienne superficie reste affiché à côté d'un champ en erreur, et un devis lancé entre-temps (option cochée) part avec l'ancienne superficie. Le bouton reste coupé (
-                                        <code>_area != null</code>
-                                        ), donc rien n'est confirmé à tort, mais l'affichage est trompeur. Masquer ou invalider le devis quand
-                                        <code>_area</code>
-                                        devient
-                                        <code>null</code>
-                                        .
-LOW (
-                                        <code>request_area_field.dart</code>
-                                        ) :
-                                        <code>digitsOnly</code>
-                                        rend
-                                        <code>bookingRequestAreaErrWhole</code>
-                                        inatteignable (un collage de « 1 500 » devient « 1500 »). Message inutile, ou retirer le filtre pour que le message serve.
-LOW : un
-                                        <code>INVALID_AREA</code>
-                                        avec
-                                        <code>reason: total_too_large</code>
-                                        (superficie dans les bornes mais total trop élevé) affiche « de 50 à 50 000 pi² », ce qui est faux pour cette cause.
-Dépendance : à livrer après #3977 en production, et après la correction du tarif de Ménage Prestige (120 $ le pied carré, #3900), comme noté dans la PR.
+Remarques mineures, non bloquantes :
+
+La recherche filtre seulement les lignes déjà chargées (le ServerCapNotice le signale).
+                                        <code>?? "-"</code>
+                                        en guillemets doubles dans ServiceRequestsPage.tsx (style).
+Rien sur le CI cloud (conforme à la règle 11), donc
+                                        <code>make ci-web</code>
+                                        local à confirmer.
                                     </div>
+                                </div>
+                            </section>
+                        </div>
+                        <div class="row fill-width">
+                            <section class="activity">
+                                <div class="field">
+                                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
+                                        <path fill-rule="evenodd" d="M2.75 2.5a.25.25 0 00-.25.25v7.5c0 .138.112.25.25.25h2a.75.75 0 01.75.75v2.19l2.72-2.72a.75.75 0 01.53-.22h4.5a.25.25 0 00.25-.25v-7.5a.25.25 0 00-.25-.25H2.75zM1 2.75C1 1.784 1.784 1 2.75 1h10.5c.966 0 1.75.784 1.75 1.75v7.5A1.75 1.75 0 0113.25 12H9.06l-2.573 2.573A1.457 1.457 0 014 13.543V12H2.75A1.75 1.75 0 011 10.25v-7.5z"/>
+                                    </svg>
+                                    <div class="content">
+                                        Commented on
+                                        <span class="issue">#3769 GH: ajouter automatiquement les versions publiées dans app_releases (état réel des stores)</span>
+                                    </div>
+                                </div>
+                                <div class="details">
+                                    <div>opened by moxer-mmh in <span class="repo">Logis-Ressources-Inc/LogisHub</span></div>
+                                    <div class="comment">En ligne : la carte « État dans les stores » de /app-versions est en prod.
+
+#4047 fusionnée dans dev (14779d7f9), release #4048 fusionnée dans main, Deploy Web réussi.
+Le bundle de admin.logishub.app appelle store-status ; /app-versions répond 200, et l'API répond 401 sans authentification, comme prévu.
+Limite connue : l'API Google Play n'expose aucune étape « en vérification ». Une note l'indique sur la page.</div>
+                                </div>
+                            </section>
+                        </div>
+                        <div class="row fill-width">
+                            <section class="activity">
+                                <div class="field">
+                                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
+                                        <path fill-rule="evenodd" d="M2.75 2.5a.25.25 0 00-.25.25v7.5c0 .138.112.25.25.25h2a.75.75 0 01.75.75v2.19l2.72-2.72a.75.75 0 01.53-.22h4.5a.25.25 0 00.25-.25v-7.5a.25.25 0 00-.25-.25H2.75zM1 2.75C1 1.784 1.784 1 2.75 1h10.5c.966 0 1.75.784 1.75 1.75v7.5A1.75 1.75 0 0113.25 12H9.06l-2.573 2.573A1.457 1.457 0 014 13.543V12H2.75A1.75 1.75 0 011 10.25v-7.5z"/>
+                                    </svg>
+                                    <div class="content">
+                                        Commented on
+                                        <span class="issue">#4047 feat(web): GH-3769 etat reel des stores dans Versions de l'app</span>
+                                    </div>
+                                </div>
+                                <div class="details">
+                                    <div>opened by moxer-mmh in <span class="repo">Logis-Ressources-Inc/LogisHub</span></div>
+                                    <div class="comment">Les deux points de la revue (7770456891) sont corrigés dans be165d913 : l'état de chargement et l'état vide sont gérés, avec deux tests. Je fusionne. Refs #3769</div>
+                                </div>
+                            </section>
+                        </div>
+                        <div class="row fill-width">
+                            <section class="activity">
+                                <div class="field">
+                                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
+                                        <path fill-rule="evenodd" d="M2.75 2.5a.25.25 0 00-.25.25v7.5c0 .138.112.25.25.25h2a.75.75 0 01.75.75v2.19l2.72-2.72a.75.75 0 01.53-.22h4.5a.25.25 0 00.25-.25v-7.5a.25.25 0 00-.25-.25H2.75zM1 2.75C1 1.784 1.784 1 2.75 1h10.5c.966 0 1.75.784 1.75 1.75v7.5A1.75 1.75 0 0113.25 12H9.06l-2.573 2.573A1.457 1.457 0 014 13.543V12H2.75A1.75 1.75 0 011 10.25v-7.5z"/>
+                                    </svg>
+                                    <div class="content">
+                                        Commented on
+                                        <span class="issue">#3413 infra: move Supabase from us-west-2 to ca-central-1 (tracking)</span>
+                                    </div>
+                                </div>
+                                <div class="details">
+                                    <div>opened by moxer-mmh in <span class="repo">Logis-Ressources-Inc/LogisHub</span></div>
+                                    <div class="comment">Inventaire en lecture seule, 2026-12-16 (US fdaiiiudyuuklcnrrivd vs Canada bdpkezjxwwgssfkcrgsq). Aucune écriture, mots de passe lus depuis Doppler, jamais affichés.
+Etat actuel
+
+Doppler prd = US (SUPABASE_PROJECT_REF vérifié). Canada n'est pas en service : 0 réservation, dernière connexion le 2026-12-10, c'est la copie de répétition du 9 décembre.
+Canada en retard sur US : auth.users 41 contre 46, migrations 533 contre 651, avatars 18 contre 71 objets, bucket dispute-evidence et contract-signatures absents, secret Vault APP_RELEASE_SYNC_SECRET absent, 40 jobs cron US contre 38 (tous inactifs à Canada), extensions fuzzystrmatch et pg_trgm absentes de Canada, pg_net, supabase_vault, wrappers plus récents. Sessions : 104 contre 0 (tout le monde se reconnecte, voulu).
+4 comptes existent seulement à Canada (3 du 9 décembre, 1 du 24 novembre), 0 réservation chacun : comptes de test de la répétition ou comptes supprimés depuis côté US. Écraser Canada ne perd aucune donnée client.
+Déclencheurs HTTP (net.http) : identiques des deux côtés (7 lignes).
+Le backend sert l'URL Supabase via /api/v1/public/app-config : aujourd'hui US. Les apps contenant GH-3428 (tags mobile-v2026.12.09 et après) relisent l'URL au lancement. Les builds plus anciens ont l'URL US compilée et resteront sur US après la bascule.
+
+Ce qui bloque ou demande un humain
+
+Builds d'avant le 9 décembre : ils continueront d'écrire dans US. Mitigation prévue : US reste intact au moins 14 jours après la bascule, requête de détection des écritures post-gel, dump delta si besoin. Le staging ne sera créé qu'après cette période.
+Google et Apple OAuth : les redirect URI https://.supabase.co/auth/v1/callback doivent être ajoutés pour Canada dans Google Cloud et Apple Developer (action humaine, voir le plan). Une fois fait, on garde aussi l'ancien URI.
+Plan gratuit Canada, pas de domaine personnalisé : les URL de stockage porteront le ref Canada.
+Répétition complète lancée maintenant (scripts/canada-cutover.sh rehearsal). Plan écrit ensuite dans docs/plans/2026-12-16-GH-3413-bascule-canada.md.</div>
                                 </div>
                             </section>
                         </div>
@@ -2881,7 +2753,7 @@ Dépendance : à livrer après #3977 en production, et après la correction du t
                                     </defs>
                                     <svg xmlns="http://www.w3.org/2000/svg" class="gauge info">
                                         <circle class="gauge-base" r="25" cx="28" cy="28"/>
-                                        <circle class="gauge-arc" transform="rotate(-90 28 28)" r="25" cx="28" cy="28" stroke-dasharray="127.72 155"/>
+                                        <circle class="gauge-arc" transform="rotate(-90 28 28)" r="25" cx="28" cy="28" stroke-dasharray="131.85333333333332 155"/>
                                     </svg>
                                     <svg xmlns="http://www.w3.org/2000/svg" mask="url(#mask)">
                                         <g stroke-width="2" fill="none" fill-rule="evenodd">
@@ -2909,10 +2781,10 @@ Dépendance : à livrer après #3977 en production, et après la correction du t
                                     <span class="prefix">Master</span>
                                     contributor
                                     <div class="value-wrapper">
-                                        <div class="value">2236</div>
+                                        <div class="value">2276</div>
                                     </div>
                                 </div>
-                                <div class="text">Opened 2236 pull requests</div>
+                                <div class="text">Opened 2276 pull requests</div>
                             </div>
                         </div>
                         <div class="achievement s largeable-width-half">
@@ -3066,7 +2938,7 @@ Dépendance : à livrer après #3977 en production, et après la correction du t
                                 <div class="title">
                                     <span class="prefix">Great</span>
                                     developer
-                                    <span class="gh">ranked 1.85m out of 264m users</span>
+                                    <span class="gh">ranked 1.86m out of 265m users</span>
                                     <div class="value-wrapper">
                                         <div class="value">37</div>
                                     </div>
@@ -3119,7 +2991,7 @@ Dépendance : à livrer après #3977 en production, et après la correction du t
                                     </defs>
                                     <svg xmlns="http://www.w3.org/2000/svg" class="gauge info">
                                         <circle class="gauge-base" r="25" cx="28" cy="28"/>
-                                        <circle class="gauge-arc" transform="rotate(-90 28 28)" r="25" cx="28" cy="28" stroke-dasharray="9.816666666666668 155"/>
+                                        <circle class="gauge-arc" transform="rotate(-90 28 28)" r="25" cx="28" cy="28" stroke-dasharray="10.333333333333334 155"/>
                                     </svg>
                                     <svg xmlns="http://www.w3.org/2000/svg" mask="url(#mask)">
                                         <g stroke-width="2" fill="none" fill-rule="evenodd">
@@ -3141,10 +3013,10 @@ Dépendance : à livrer après #3977 en production, et après la correction du t
                                     <span class="prefix">Great</span>
                                     deployer
                                     <div class="value-wrapper">
-                                        <div class="value">219</div>
+                                        <div class="value">220</div>
                                     </div>
                                 </div>
-                                <div class="text">Repositories have been deployed 219 times</div>
+                                <div class="text">Repositories have been deployed 220 times</div>
                             </div>
                         </div>
                         <div class="achievement b largeable-width-half">
@@ -3264,7 +3136,7 @@ Dépendance : à livrer après #3977 en production, et après la correction du t
                                 <div class="title">
                                     <span class="prefix"></span>
                                     Influencer
-                                    <span class="gh">ranked 535k out of 264m users</span>
+                                    <span class="gh">ranked 535k out of 265m users</span>
                                     <div class="value-wrapper">
                                         <div class="value">38</div>
                                     </div>
@@ -3564,7 +3436,7 @@ Dépendance : à livrer après #3977 en production, et après la correction du t
             </section>
             <footer>
                 <span>These metrics include private contributions</span>
-                <span>Last updated 16 Dec 2026, 01:49:19  with lowlighter/metrics@3.35.0-beta</span>
+                <span>Last updated 16 Dec 2026, 13:04:03  with lowlighter/metrics@3.35.0-beta</span>
             </footer>
         </div>
         <div xmlns="http://www.w3.org/1999/xhtml" id="metrics-end"></div>
